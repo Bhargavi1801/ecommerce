@@ -1,0 +1,7 @@
+{
+  "name":"Sample Tee",
+  "description":"100% cotton",
+  "price": 19.99,
+  "category": "Apparel",
+  "inStock": true
+}
